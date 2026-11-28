@@ -1,0 +1,418 @@
+[
+  {
+    "name": "top_1",
+    "peers": [
+      {
+        "company": "C1",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 23,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_2",
+    "peers": [
+      {
+        "company": "C2",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 24,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_3",
+    "peers": [
+      {
+        "company": "C3",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 25,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_4",
+    "peers": [
+      {
+        "company": "C4",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 26,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_5",
+    "peers": [
+      {
+        "company": "C5",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 27,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_6",
+    "peers": [
+      {
+        "company": "C6",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 28,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_7",
+    "peers": [
+      {
+        "company": "C7",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 29,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_8",
+    "peers": [
+      {
+        "company": "C8",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 30,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_9",
+    "peers": [
+      {
+        "company": "C9",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 31,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_10",
+    "peers": [
+      {
+        "company": "C10",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 32,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "top_11",
+    "peers": [
+      {
+        "company": "C11",
+        "sector": "SaaS",
+        "revenue": 100,
+        "ebitda": 33,
+        "currency": "USD"
+      }
+    ],
+    "expected": "TOP_QUARTILE"
+  },
+  {
+    "name": "par_12",
+    "peers": [
+      {
+        "company": "C12",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 18,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_13",
+    "peers": [
+      {
+        "company": "C13",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 19,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_14",
+    "peers": [
+      {
+        "company": "C14",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 20,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_15",
+    "peers": [
+      {
+        "company": "C15",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 21,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_16",
+    "peers": [
+      {
+        "company": "C16",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 18,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_17",
+    "peers": [
+      {
+        "company": "C17",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 19,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_18",
+    "peers": [
+      {
+        "company": "C18",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 20,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_19",
+    "peers": [
+      {
+        "company": "C19",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 21,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_20",
+    "peers": [
+      {
+        "company": "C20",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 18,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "par_21",
+    "peers": [
+      {
+        "company": "C21",
+        "sector": "Retail",
+        "revenue": 100,
+        "ebitda": 19,
+        "currency": "INR"
+      }
+    ],
+    "expected": "AT_PAR"
+  },
+  {
+    "name": "under_22",
+    "peers": [
+      {
+        "company": "C22",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 2,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_23",
+    "peers": [
+      {
+        "company": "C23",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 3,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_24",
+    "peers": [
+      {
+        "company": "C24",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 4,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_25",
+    "peers": [
+      {
+        "company": "C25",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 5,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_26",
+    "peers": [
+      {
+        "company": "C26",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 6,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_27",
+    "peers": [
+      {
+        "company": "C27",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 7,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_28",
+    "peers": [
+      {
+        "company": "C28",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 8,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_29",
+    "peers": [
+      {
+        "company": "C29",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 9,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_30",
+    "peers": [
+      {
+        "company": "C30",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 10,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_31",
+    "peers": [
+      {
+        "company": "C31",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 11,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  },
+  {
+    "name": "under_32",
+    "peers": [
+      {
+        "company": "C32",
+        "sector": "Ops",
+        "revenue": 100,
+        "ebitda": 12,
+        "currency": "EUR"
+      }
+    ],
+    "expected": "UNDERPERFORMING"
+  }
+]

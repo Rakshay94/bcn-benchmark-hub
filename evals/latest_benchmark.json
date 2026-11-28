@@ -1,0 +1,9 @@
+{
+  "scenarios": 32,
+  "passed": 32,
+  "accuracy": 1.0,
+  "schema_adherence": 1.0,
+  "p50_ms": 10.71,
+  "p95_ms": 12.15,
+  "fallback_recovery": 1.0
+}
